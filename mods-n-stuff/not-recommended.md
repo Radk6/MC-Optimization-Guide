@@ -40,7 +40,8 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | lazy-language-loader | Redundant with Language Reload |
 | Methane | Disables light calculations, breaks Vanilla parity, incompatible with ScalableLux |
 | Moonrise | Compatibility issues | 
-| Noisium | Negligible performance improvement |
+| Noisium/NoisiumForked | No performance improvement, abandoned |
+| Noisiumed | AI-generated fork of Noisium. See above |
 | No See, No Tick | Redundant as Vanilla has a simulation distance option |
 | OptiFine | [Various reasons](opti-not-so-fine.md) |
 | Palladium | Negligible performance improvement |
@@ -102,7 +103,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Legendary Block Entities | Redundant with Optimized Block Entities |
 | MemoryLeakFix | Redundant, Mojang fixed most of the memory leaks |
 | Methane | Disables light calculations, breaks Vanilla parity, incompatible with Starlight |
-| Noisium | Negligible performance improvement |
+| Noisium/NoisiumForked | No performance improvement, abandoned |
 | No See, No Tick | Redundant as Vanilla has a simulation distance option |
 | OptiFine | [Various reasons](opti-not-so-fine.md) |
 | OptiLeaves | Redundant with CullLessLeaves Reforged |
@@ -168,7 +169,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | lazy-language-loader | Redundant with Language Reload |
 | Lightspeed | Redundant with ModernFix |
 | Methane | Disables light calculations, breaks Vanilla parity, incompatible with Starlight |
-| Noisium (Unofficial Port) | Negligible performance improvement |
+| Noisium (Unofficial Port) | No performance improvement |
 | No See, No Tick | Redundant as Vanilla has a simulation distance option |
 | OptiFine | [Various reasons](opti-not-so-fine.md) |
 | OptiLeaves | Redundant with CullLessLeaves Reforged |
@@ -226,7 +227,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Ksyxis | Removes spawn chunks |
 | lazy-language-loader | Redundant with Language Reload |
 | Lightspeed | Redundant with ModernFix |
-| NoisiumLegacy | Negligible performance improvement |
+| NoisiumLegacy | No performance improvement |
 | No See, No Tick | Redundant as Vanilla has a simulation distance option |
 | OptiFine | [Various reasons](opti-not-so-fine.md) |
 | OptiLeaves | Redundant with CullLessLeaves Reforged |
